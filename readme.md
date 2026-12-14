@@ -1,4 +1,5 @@
-HoellStream displays TikTok, Twitch, and YouTube chats and stream events in two separate windows:
+HoellStream brings TikTok, Twitch, and YouTube chat and stream events together on Windows and macOS.
+
 [![HoellStream — interactive demo](./images/demo.png)](https://lordhoell.github.io/HoellStream/)
 
 ▶ **[Try the interactive demo in your browser](https://lordhoell.github.io/HoellStream/)**
@@ -6,13 +7,31 @@ HoellStream displays TikTok, Twitch, and YouTube chats and stream events in two 
 **Overlay:** stream events like follows, subs, bits, superchats, and more  
 **Chat:** unified chat feed from TikTok, Twitch, and YouTube
 
+## Download HoellStream 3.5
+
+| Platform | Download |
+| --- | --- |
+| Windows | [HoellStream.exe](https://github.com/lordhoell/HoellStream/releases/download/v3.0/HoellStream.exe) |
+| Mac with Apple silicon (M1 or newer) | [Mac preview for Apple silicon (.dmg)](https://github.com/lordhoell/HoellStream/releases/download/v3.0/HoellStream-3.5.0-mac-arm64.dmg) |
+| Mac with an Intel processor | [Mac preview for Intel (.dmg)](https://github.com/lordhoell/HoellStream/releases/download/v3.0/HoellStream-3.5.0-mac-x64.dmg) |
+
+On Windows, double-click **HoellStream.exe** to get started.
+
+### Install on a Mac
+
+The preview requires macOS 12 Monterey or later. To choose a download, open **Apple menu > About This Mac**. If you see **Chip**, choose Apple silicon. If you see **Processor** with an Intel name, choose Intel.
+
+1. Open the downloaded disk image and drag **HoellStream** to **Applications**.
+2. Eject the disk image and open **HoellStream** from **Applications**.
+
+Apple hasn't notarized this preview. If macOS can't verify the app, follow [Apple's instructions for opening apps from a trusted source](https://support.apple.com/en-us/102445). Only proceed if you trust the download.
+
+For YouTube viewer statistics, install Google Chrome in **Applications**. Voice commands and the option to pause text-to-speech while you talk require microphone access.
+
 ## Prerequisites:
 * EulerStream Account: API Key for TikTok
 * Twitch Dev Console App: Client ID and Client Secret
 * Google Cloud Console App: Client ID and Client Secret
-
-## Launch the app
-Double-click the provided HoellStream.exe to open both Overlay and Chat windows
 
 ## Edit configuration
 * Open the app menu and select Settings
